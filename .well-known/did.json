@@ -3,13 +3,24 @@
     "https://www.w3.org/ns/did/v1",
     "https://w3id.org/security/suites/jws-2020/v1"
   ],
-  "id": "did:web:ies.discom.example",
-  "verificationMethod": [{
-    "id": "did:web:ies.discom.example#key-0",
-    "type": "JsonWebKey",
-    "controller": "did:web:ies.discom.example",
-    "publicKeyJwk": { "kty": "EC", "crv": "P-256", "x": "...", "y": "..." }
-  }],
-  "authentication":  ["did:web:ies.discom.example#key-0"],
-  "assertionMethod": ["did:web:ies.discom.example#key-0"]
+  "id": "did:web:711ayush711.github.io",
+  "verificationMethod": [
+    {
+      "id": "did:web:711ayush711.github.io#key-0",
+      "type": "JsonWebKey",
+      "controller": "did:web:711ayush711.github.io",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "PbAdD5izF7aOUv-5VqbivnGHsHvU8x5DPyLhdgPkqFc",
+        "y": "UH37ZHZpgptZTHfeNy3KyWkI7LFdZbsNgZyu9jp_fJw"
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:711ayush711.github.io#key-0"
+  ],
+  "assertionMethod": [
+    "did:web:711ayush711.github.io#key-0"
+  ]
 }
